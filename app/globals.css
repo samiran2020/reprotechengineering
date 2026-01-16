@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+body{color: #212121;}
+/* common class */
+.c-container{max-width: 1366px; margin: 0 auto; padding: 0 15px;}
+.common-font{font-size: 16px;}
+.common-font2{font-size: 18px;}
+.dark{color: #212121;}
+.orange{color: #F58120;}
+.header-font{font-size: 50px;}
+.header-font2{font-size: 40px;}
+.header-font3{font-size: 30px;}
+.common-btn-one{transition: 0.4s;color: #000; font-size: 16px; font-weight: 600; line-height: 0.5; padding: 8px 10px 8px 15px; border: 1px solid #D9D9D9; border-radius: 50px; display: flex; width: auto; text-align: center; justify-content: center; align-items: center; cursor: pointer; overflow: hidden;}
+.common-btn-one img{display: inline-block;}
+.common-btn-one .button-span{ background-color: #F58120; border-radius: 50px; height: 27px; width: 27px; display: flex; justify-content: center; align-items: center; flex-direction: column; position: relative; z-index: 2;}
+.common-btn-one::after{content: ""; position: absolute; right: 20px; top: 22px; width: 2px; height: 2px; background-color: #F58120; z-index: 1; transition: 0.4s;}
+.common-btn-one:hover::after{width: 100%; height: 100%; top: 0; right: 0; border-radius: 50px;}
+.common-btn-one:hover{color: #fff;}
+
+.common-btn-two{transition: 0.4s;color: #fff; font-size: 16px; font-weight: 600; line-height: 0.5; padding: 8px 10px 8px 15px; border: 1px solid #fff; border-radius: 50px; display: flex; width: auto; text-align: center; justify-content: center; align-items: center; cursor: pointer; overflow: hidden;}
+.common-btn-two img{display: inline-block;}
+.common-btn-two .button-span{ background-color: #F58120; border-radius: 50px; height: 27px; width: 27px; display: flex; justify-content: center; align-items: center; flex-direction: column; position: relative; z-index: 2;}
+.common-btn-two::after{content: ""; position: absolute; right: 20px; top: 22px; width: 2px; height: 2px; background-color: #F58120; z-index: 1; transition: 0.4s;}
+.common-btn-two:hover::after{width: 100%; height: 100%; top: 0; right: 0; border-radius: 50px;}
+.common-btn-two:hover{color: #fff;}
+/* header */
+
